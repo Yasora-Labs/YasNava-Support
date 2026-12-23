@@ -20,7 +20,7 @@ The desktop app can open playlists (`.m3u`, `.m3u8`, `.xspf`), subtitle files (`
 Browse a WebDAV folder over HTTPS, read-only. Addresses outside the folder you opened, and redirects to other sites, are refused.
 
 ## Not possible yet
-- **SMB, SFTP and FTP shares.** A browser cannot open these connections on its own; they need the native apps. Planned, not built.
+- **SMB, SFTP and FTP shares in the web version.** A browser cannot open these connections on its own. The Android build has them (in development).
 - **Casting to a TV** with Google Cast or AirPlay. Planned, not built.
 
 ## Without any IPTV

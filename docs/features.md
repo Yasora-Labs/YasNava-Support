@@ -12,7 +12,7 @@
 | Programme guide import (XMLTV file) | Available |
 | WebDAV folder browsing over HTTPS (read-only) | Available |
 | Open playlists and video files from your computer (desktop app) | Available |
-| SMB, SFTP and FTP network shares | On the way |
+| SMB, SFTP, FTP and WebDAV network shares | Available in the Android build (in development); not in the web candidate |
 
 ## Player
 | Feature | Status |
